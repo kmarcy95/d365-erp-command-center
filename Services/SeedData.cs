@@ -47,7 +47,7 @@ public static class SeedData
             Version = "FY26 Original",
             Status = "Approved",
             Scenario = "Annual operating plan",
-            Owner = "Keith Marcy, Financial Controller",
+            Owner = "Keystone Marcy, Financial Controller",
             Approver = "D. Alvarez, VP Finance",
             SubmittedDate = new DateOnly(2025, 11, 18),
             ApprovedDate = new DateOnly(2025, 12, 5),
@@ -61,16 +61,16 @@ public static class SeedData
 
         d.AuditLog = new List<AuditEntry>
         {
-            E(0.4, "Keith Marcy", "Financial Controller", "Budget", "Viewed report", "Opened Budget vs Actual (FY26 Original)"),
-            E(2.1, "Keith Marcy", "Financial Controller", "Budget", "Exported data", "Downloaded budget-vs-actual.csv"),
+            E(0.4, "Keystone Marcy", "Financial Controller", "Budget", "Viewed report", "Opened Budget vs Actual (FY26 Original)"),
+            E(2.1, "Keystone Marcy", "Financial Controller", "Budget", "Exported data", "Downloaded budget-vs-actual.csv"),
             E(6.5, "S. Whitfield", "FP&A Analyst", "Budget", "Edited line", "Marketing · Trade Promotions actual updated to period close"),
             E(20, "System", "Integration", "GL", "Data sync", "Posted GL period May FY26 from D365 F&O (1,284 entries)"),
             E(21, "System", "Integration", "AP", "Data sync", "Imported 64 vendor invoices via Data Management Framework"),
             E(28, "D. Alvarez", "VP Finance", "Budget", "Approved", "Approved FY26 Original operating plan"),
-            E(30, "Keith Marcy", "Financial Controller", "Budget", "Submitted", "Submitted FY26 Original for approval"),
+            E(30, "Keystone Marcy", "Financial Controller", "Budget", "Submitted", "Submitted FY26 Original for approval"),
             E(52, "M. Okafor", "Security Admin", "Security", "Role change", "Granted 'Budget contributor' to S. Whitfield"),
             E(73, "System", "Integration", "Inventory", "Data sync", "Refreshed on-hand from warehouse SAT/DAL/HOU"),
-            E(96, "Keith Marcy", "Financial Controller", "GL", "Closed period", "Soft-closed April FY26"),
+            E(96, "Keystone Marcy", "Financial Controller", "GL", "Closed period", "Soft-closed April FY26"),
         };
     }
 

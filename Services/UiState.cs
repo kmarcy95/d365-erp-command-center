@@ -30,7 +30,7 @@ public class UiState
     public string DefaultLanding { get; private set; } = "";
 
     // Signed-in user (demo identity).
-    public string UserName => "Keith Marcy";
+    public string UserName => "Keystone Marcy";
     public string UserRole => "Financial Controller";
     public string UserInitials => "KM";
 
